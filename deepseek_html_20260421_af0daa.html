@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Календарь-навигатор</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            background: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+        .calendar-container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        .instruction {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="calendar-container">
+        <!-- ВАША КАРТИНКА КАЛЕНДАРЯ -->
+        <img src="calendar.jpg" alt="Календарь" usemap="#calendar-map">
+        
+        <map name="calendar-map">
+            <!-- Числа 1-6 (общая область) -->
+            <area shape="rect" coords="127,155,798,233" href="https://www.calend.ru/holidays/0/0/3126/" target="_blank" alt="Числа 1-6">
+            
+            <!-- Число 7 -->
+            <area shape="rect" coords="15,236,124,315" href="https://www.calend.ru/holidays/0/0/3126/" target="_blank" alt="7 число">
+            
+            <!-- Число 11 -->
+            <area shape="rect" coords="464,236,573,314" href="https://www.calend.ru/holidays/0/0/3170/" target="_blank" alt="11 число">
+            
+            <!-- Число 13 -->
+            <area shape="rect" coords="690,238,797,313" href="https://www.calend.ru/holidays/0/0/3125/" target="_blank" alt="13 число">
+            
+            <!-- Число 16 -->
+            <area shape="rect" coords="239,317,348,394" href="https://www.calend.ru/holidays/0/0/579/" target="_blank" alt="16 число">
+            
+            <!-- Число 20 -->
+            <area shape="rect" coords="690,317,797,394" href="https://www.calend.ru/holidays/0/0/3735/" target="_blank" alt="20 число">
+            
+            <!-- Число 22 -->
+            <area shape="rect" coords="128,398,236,475" href="https://www.calend.ru/holidays/0/0/2540/" target="_blank" alt="22 число">
+            
+            <!-- Число 25 -->
+            <area shape="rect" coords="352,398,460,475" href="https://www.calend.ru/holidays/0/0/580/" target="_blank" alt="25 число">
+            
+            <!-- Число 26 -->
+            <area shape="rect" coords="577,398,684,475" href="https://www.cge48.ru/gigienicheskoe-vospitanie-i-obuchenie/informaciya-dlya-naseleniya/3487-vsemirnyi-den-zdorovya-okruzhayuschei-sredy.htm" target="_blank" alt="26 число">
+            
+            <!-- Число 4 (следующий месяц) -->
+            <area shape="rect" coords="688,479,795,555" href="https://www.calend.ru/holidays/0/0/2875/" target="_blank" alt="4 число (след. месяц)">
+        </map>
+        
+        <div class="instruction">
+            📅 Кликните на любое число — откроется нужный сайт
+        </div>
+    </div>
+</body>
+</html>
